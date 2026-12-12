@@ -1,4 +1,9 @@
-# Your Time Is Worth
+<p align="center">
+  <img src="icons/icon-512.png" width="128" height="128" alt="YTIW App Icon">
+</p>
+
+<h1 align="center">Your Time Is Worth</h1>
+
 ### What is the time cost of your purchase?
 
 You input your pay rate and how much you wish to spend, and the app replies how much time your purchase will cost.
